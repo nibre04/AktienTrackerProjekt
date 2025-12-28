@@ -1,0 +1,265 @@
+/* Farbschema*/
+:root {
+    --hintergrund: #fcfdfe;
+    --blau: #3a86ff;
+    --text: #2d3436;
+    --weiss: #ffffff;
+    --grau: #f1f3f5;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: var(--hintergrund);
+    color: var(--text);
+}
+
+/* Header & Footer */
+.navi-bg {
+    background: rgba(255, 255, 255, 0.8) !important;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.nav-link {
+    position: relative;
+    color: var(--text);
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: var(--blau);
+}
+
+/* "Studentische" Namen */
+.schrift-blau {
+    color: var(--blau);
+}
+
+.text-fett {
+    font-weight: 800;
+}
+
+.mein-footer {
+    background-color: var(--weiss);
+    border-top: 1px solid var(--grau);
+}
+
+/* Start Bereich */
+.start-banner {
+    padding: 80px 0;
+    background: radial-gradient(circle at top right, #eef2ff, transparent),
+        radial-gradient(circle at bottom left, #f5f3ff, transparent);
+}
+
+/* Suche */
+.such-bereich {
+    display: flex;
+    background: var(--weiss);
+    padding: 8px;
+    border-radius: 20px;
+    border: 1px solid var(--grau);
+    position: relative;
+}
+
+.dropdown-liste {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 8px;
+    right: 8px;
+    background: var(--weiss);
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(31, 41, 55, 0.08);
+    border: 1px solid rgba(0, 0, 0, 0.04);
+    z-index: 1100;
+    max-height: 360px;
+    overflow: auto;
+    padding: 6px;
+}
+
+.dropdown-eintrag {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.12s ease;
+}
+
+.dropdown-eintrag:hover {
+    background: #f0f7ff;
+}
+
+.dropdown-kuerzel {
+    background: var(--grau);
+    color: var(--blau);
+    padding: 6px 10px;
+    border-radius: 8px;
+    font-weight: 700;
+    min-width: 72px;
+    text-align: center;
+}
+
+.such-bereich input {
+    border: none;
+    font-size: 1.1rem;
+    padding-left: 20px;
+}
+
+.such-bereich input:focus {
+    box-shadow: none;
+}
+
+.such-knopf {
+    background-color: var(--blau);
+    color: var(--weiss);
+    border-radius: 15px;
+    padding: 10px 30px;
+    font-weight: 600;
+}
+
+/* Karten auf der Startseite */
+.aktien-box {
+    border-radius: 24px;
+    padding: 20px;
+    transition: all 0.3s ease;
+}
+
+.aktien-box:hover {
+    transform: translateY(-5px);
+    background: var(--weiss);
+}
+
+.symbol-text {
+    background: var(--grau);
+    color: var(--blau);
+    border-radius: 8px;
+    padding: 6px 10px;
+}
+
+.trenn-strich {
+    width: 50px;
+    height: 3px;
+    background: var(--blau);
+    margin: 0 auto;
+    border-radius: 10px;
+}
+
+/* Detailseite */
+.seite-grau {
+    background-color: #fcfdfe;
+}
+
+.firmen-bild-box {
+    width: 100px;
+    height: 100px;
+    background: white;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    overflow: hidden;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.grosses-kuerzel {
+    background: var(--blau);
+    color: white;
+    padding: 5px 15px;
+    border-radius: 10px;
+    font-size: 1rem;
+    letter-spacing: 1px;
+}
+
+.preis-anzeige {
+    background: white;
+    padding: 15px 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    display: inline-block;
+}
+
+.wahrungs-text {
+    font-size: 1rem;
+    color: var(--blau);
+    font-weight: 800;
+    margin-left: 5px;
+}
+
+.daten-box {
+    background: white;
+    border-radius: 30px;
+    border: 1px solid rgba(0, 0, 0, 0.03);
+}
+
+.hinweis-kasten {
+    background-color: #f0f7ff;
+    border-left: 4px solid var(--blau);
+}
+
+.zahlen-zeile {
+    font-size: 1.05rem;
+}
+
+/* Doku Seite */
+.doku-kasten {
+    background: var(--weiss);
+    border-radius: 30px;
+    border: 1px solid rgba(0, 0, 0, 0.03);
+}
+
+.technik-kasten {
+    background-color: #f8f9fa;
+    border: 1px solid #e9ecef;
+    transition: all 0.3s ease;
+}
+
+.technik-kasten:hover {
+    background-color: #ffffff;
+    border-color: var(--blau);
+    transform: scale(1.03);
+}
+
+.code-beispiel {
+    background-color: #f1f3f5;
+    border-radius: 12px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+code {
+    color: #e83e8c;
+    word-break: break-all;
+}
+
+/* Markt Tabelle */
+.table thead th {
+    border-top: none;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+    padding: 20px 10px;
+    color: #6c757d;
+}
+
+.table tbody td {
+    padding: 20px 10px;
+    vertical-align: middle;
+}
+
+.text-gruen {
+    color: #27ae60;
+    font-weight: 600;
+}
+
+.text-rot {
+    color: #e74c3c;
+    font-weight: 600;
+}
+
+.mini-knopf {
+    padding: 5px 15px;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}

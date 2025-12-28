@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Markt-Übersicht | NicoTracker</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="seite-grau">
+
+    <nav class="navbar navbar-expand-lg navbar-light navi-bg sticky-top">
+        <div class="container">
+            <a class="navbar-brand text-fett" href="index.html">
+                <span class="schrift-blau">Nico</span>Tracker
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#hauptNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="hauptNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="index.html">Suche</a></li>
+                    <li class="nav-item"><a class="nav-link active fw-semibold" href="markt.html">Markt</a></li>
+                    <li class="nav-item"><a class="nav-link fw-semibold" href="info.html">Infos</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container my-5">
+        <div class="row align-items-end mb-5">
+            <div class="col-md-8">
+                <h1 class="display-5 text-fett mb-2">Live-Markt</h1>
+                <p class="text-secondary mb-0">Beobachte die Kursentwicklung führender Unternehmen in Echtzeit.</p>
+            </div>
+            <div class="col-md-4 text-md-end">
+                <button class="btn btn-outline-primary rounded-pill fw-bold" onclick="marktDatenAktualisieren()">
+                    Daten aktualisieren
+                </button>
+            </div>
+        </div>
+
+        <div class="daten-box shadow-sm border-0 overflow-hidden">
+            <div class="table-responsive">
+                <table class="table table-hover mb-0" id="marktTabelle">
+                    <thead class="table-light">
+                        <tr>
+                            <th class="ps-4">Unternehmen</th>
+                            <th>Symbol</th>
+                            <th>Kurs</th>
+                            <th>Änderung (%)</th>
+                            <th class="text-end pe-4">Aktion</th>
+                        </tr>
+                    </thead>
+                    <tbody id="marktTabelleInhalt">
+                        <tr>
+                            <td class="ps-4 fw-bold">Wird geladen...</td>
+                            <td>---</td>
+                            <td>---</td>
+                            <td>---</td>
+                            <td class="text-end pe-4">---</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="mt-4 p-3 hinweis-kasten rounded-4">
+            <p class="small mb-0 text-muted">
+                <strong>Hinweis:</strong> Hier wird eine Auswahl der relevantesten Aktienunternehmen gelistet. Unter
+                "Suche" kannst du weitere Aktien analysieren.
+            </p>
+        </div>
+    </main>
+
+    <footer class="mein-footer py-5 mt-auto">
+        <div class="container text-center">
+            <div class="trenn-strich mb-4"></div>
+            <p class="mb-0 fw-bold">NicoTracker</p>
+            <p class="small text-secondary">Projekt Modul Webentwicklung DHBW HN</p>
+        </div>
+    </footer>
+
+    <script src="logik.js"></script>
+    <script>
+        // Manuelles Initialisieren beim Laden 
+        window.onload = initialisiereMarktSeite;
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
